@@ -9,11 +9,10 @@
 2. Design Intent
 3. Reference
     1. Domain
-
-  2. Store
-  3. Service
-  4. Resource
-    1. Response
-  5. Data
-  6. Security
-  7. Utils
+    2. Store
+    3. Service
+    4. Resource
+        1. Response
+    5. Data
+    6. Security
+    7. Utils
