@@ -8,7 +8,8 @@
 1. Overview
 2. Design Intent
 3. Reference
-  3.1 Domain
+    3.1 Domain
+
   2. Store
   3. Service
   4. Resource
