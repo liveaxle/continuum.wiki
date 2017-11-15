@@ -13,6 +13,7 @@
     3. Service
     4. Resource
         1. Response
+    5. Model
     5. Data
     6. Security
     7. Utils
