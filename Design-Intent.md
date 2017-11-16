@@ -6,5 +6,11 @@ The general idea behind this *ideology* is to provided each piece of functionali
 * A means for saving application state *abstracted* from ephemeral things like UI components: [`Store`].
 * A means for making requests semantically that can be consumed by multiple clients: [`Resource`].
 * A means for having consistent API around application data: [`Data`].
+* A place to add custom methods for interacting with domain data: [`Service`]
 * A means for handling sensitive data: [`Security`].
 * Basic utility functions: [`Utils`].
+
+And lastly, *a means of composing the above intents into an interface for a consistent architecture.*
+
+The tl;dr of this is that the above modules are unopinionated and can be used independently. Using the `Domain` interface will wire each module together with some opinions as to how, which are covered in the Data Flow page.
+
