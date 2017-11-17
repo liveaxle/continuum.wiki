@@ -5,7 +5,7 @@ The general idea behind this *ideology* is to provided each piece of functionali
 * A system for ingesting, validating and factory-izing schemas: [`Model`].
 * A means for saving application state *abstracted* from ephemeral things like UI components: [`Store`].
 * A means for making requests semantically that can be consumed by multiple clients: [`Resource`].
-* A means for having consistent API around application data: [`Data`].
+* A means for having consistent API around data structures: [`Data`].
 * A place to add custom methods for interacting with domain data: [`Service`]
 * A means for handling sensitive data: [`Security`].
 * Basic utility functions: [`Utils`].
