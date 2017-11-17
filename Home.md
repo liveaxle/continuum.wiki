@@ -8,6 +8,10 @@
 1. [Overview](https://github.com/continuum-studios/continuum/wiki/Overview)
 2. [Design Intent](https://github.com/continuum-studios/continuum/wiki/Design-Intent)
 2. [Implementation](https://github.com/continuum-studios/continuum/wiki/Implementation)
+3. Contributing
+
+*** 
+
 3. Reference
     1. Domain
     2. Store
