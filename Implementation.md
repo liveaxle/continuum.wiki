@@ -32,6 +32,9 @@ export default new Domain('Users', {Service, Store, Model, Resource});
 ```
 
 Now, inside of some view-controller function (really any function that is called in response to a url change):
+
+*`/public/home.js`*
+
 ```
 import Users from '~/domains/users';
 
