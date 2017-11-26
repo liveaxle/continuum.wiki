@@ -1,5 +1,6 @@
 This sections aims to cover how everything fits together for a few use cases. For specific module API, please see the reference section.
 ***
+#### Creating a Domain
 
 The entry point to this way of thinking is a `domain`. A domain is expected to be given instances of any modules you give it, expose them, and wire them together. Consider:
 
@@ -30,6 +31,8 @@ import Store from './users.store';
  */
 export default new Domain('Users', {Service, Store, Model, Resource});
 ```
+
+#### Using a Domain
 
 Now, inside of some view-controller function (really any function that is called in response to a url change):
 
