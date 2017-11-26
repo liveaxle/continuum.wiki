@@ -52,8 +52,8 @@ On the surface it is really that simple, but lets talk about what a `<Domains>.g
 * First it checks the provided `Store` to see if any data exists and isn't *expired*
     * If data is found in the store return it.
     * If no data is found, pull from `Resource`
-* Once data is returned from either source, it is given to the `Service` to perform any inbound transformations.
-* Once the service has completed the transforms it is saved to the `Store`
+* Once data is returned from the `Resource` it is given to the `Service` to perform any inbound transformations.
+* Once the service has completed any transforms it is saved to the `Store`
 * And once it is saved to the store it returns it to the caller. 
 
 
