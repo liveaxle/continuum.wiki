@@ -18,7 +18,7 @@ Reference
 2. [Store](https://github.com/continuum-studios/continuum/wiki/Reference:Store)
 3. [Service](https://github.com/continuum-studios/continuum/wiki/Reference:Service)
 4. [Resource](https://github.com/continuum-studios/continuum/wiki/Reference:Resource)
-  1. [Response](https://github.com/continuum-studios/continuum/wiki/Reference:Resource:Response)
+    1. [Response](https://github.com/continuum-studios/continuum/wiki/Reference:Resource:Response)
 5. [Model](https://github.com/continuum-studios/continuum/wiki/Reference:Model)
 5. [Data](https://github.com/continuum-studios/continuum/wiki/Reference:Data)
 6. [Router](https://github.com/continuum-studios/continuum/wiki/Reference:Router)
