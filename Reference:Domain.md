@@ -52,3 +52,33 @@ Domains are a way to represent a "real world" thing. They are usually considered
    </tr>
   </tbody>
 </table>
+
+### Methods
+
+<table>
+  <thead>
+   <tr>
+     <th>Name</th>
+     <th>Arguments</th>
+     <th>Returns</th>
+     <th>Description</th>
+   </tr>
+  </thead>
+  <tbody>
+   <tr>
+     <td>get</td>
+     <td>
+<table>
+<tr>
+  <th>Name</th>
+  <th>Arguments</th>
+  <th>Returns</th>
+  <th>Description</th>
+</tr>
+</table>
+     </td>
+     <td>Uses the Domain to get data from the Store and/or the Resource</td>
+     <td>False</td>
+   </tr>
+  </tbody>
+</table>
