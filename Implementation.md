@@ -90,4 +90,5 @@ class HomeComponent {
   }
 }
 ```
+By doing it this way you avoid having to care about *when* the data call is finished an instead just create a subscription that will run *whenever* it's finished.
 
