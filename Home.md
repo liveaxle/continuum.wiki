@@ -13,14 +13,14 @@
 *** 
 
 3. Reference
-    1. Domain
-    2. Store
-    3. Service
-    4. Resource
-        1. Response
-    5. Model
-    5. Data
-    6. Router
-    6. View
-    6. Security
-    7. Utils
+    1. [Domain](https://github.com/continuum-studios/continuum/wiki/Reference:Domain)
+    2. [Store](https://github.com/continuum-studios/continuum/wiki/Reference:Store)
+    3. [Service](https://github.com/continuum-studios/continuum/wiki/Reference:Service)
+    4. [Resource](https://github.com/continuum-studios/continuum/wiki/Reference:Resource)
+        1. [Response](https://github.com/continuum-studios/continuum/wiki/Reference:Resource:Response)
+    5. [Model](https://github.com/continuum-studios/continuum/wiki/Reference:Model)
+    5. [Data](https://github.com/continuum-studios/continuum/wiki/Reference:Data)
+    6. [Router](https://github.com/continuum-studios/continuum/wiki/Reference:Router)
+    6. [View](https://github.com/continuum-studios/continuum/wiki/Reference:View)
+    6. [Security](https://github.com/continuum-studios/continuum/wiki/Reference:Security)
+    7. [Utils](https://github.com/continuum-studios/continuum/wiki/Reference:Utils)
