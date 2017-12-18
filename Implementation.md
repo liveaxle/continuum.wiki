@@ -57,6 +57,37 @@ On the surface it is really that simple, but lets talk about what a `<Domains>.g
     * If no data is found, pull from `Resource`
 * Once data is returned from the `Resource` it is given to the `Service` to perform any inbound transformations.
 * Once the service has completed any transforms it is saved to the `Store`
-* And once it is saved to the store it returns it to the caller. 
+* Once the data has been saved to the store it dispatches an event.
+* Additionally it returns the data to the caller. 
 
+This means that you can be reactive to any store updates, both on page load and thereafter. Consider:
+
+*`/public/home.js`*
+
+```
+import Users from '~/domains/users';
+
+
+class HomeComponent {
+  constructor() {
+    super();
+
+    this.subscriptions = {
+      users: Users.subscribe(this.updateUsers)
+    };
+  }
+
+  someFunctionThatRunsWhenTheComponentIsLoaded() {
+    Users.get();
+  }
+
+  someFunctionThatRunsWhenTheComponentIsDestroyed() {
+    Object.keys(this.subscriptions).forEach(sub => this.subscriptions[sub].cancel());
+  }
+
+  updateUsers(data) {
+    // Thing that updates users because the store was updated.
+  }
+}
+```
 
