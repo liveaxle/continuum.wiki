@@ -7,12 +7,18 @@ Domains are a way to represent a "real world" thing. They are usually considered
 <table>
   <thead>
    <tr>
-     <th>Test</th>
+     <th>Name</th>
+     <th>Type</th>
+     <th>Description</th>
+     <th>Required</th>
    </tr>
   </thead>
   <tbody>
    <tr>
-     <td>Test</td>
+     <td>Service</td>
+     <td>`Continuum.Service`</td>
+     <td>The service instance attached to the domain</td>
+     <td>False</td>
    </tr>   
   </tbody>
 </table>
