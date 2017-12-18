@@ -12,7 +12,7 @@
 
 *** 
 
-3. Reference
+Reference
     1. [Domain](https://github.com/continuum-studios/continuum/wiki/Reference:Domain)
     2. [Store](https://github.com/continuum-studios/continuum/wiki/Reference:Store)
     3. [Service](https://github.com/continuum-studios/continuum/wiki/Reference:Service)
