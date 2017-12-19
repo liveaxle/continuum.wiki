@@ -18,7 +18,7 @@ Domains are a way to represent a "real world" thing. They are usually considered
   <tbody>
    <tr>
      <td>Service</td>
-     <td>[Continuum.Service](https://github.com/continuum-studios/continuum/wiki/Reference:Service)</td>
+     <td><a href="https://github.com/continuum-studios/continuum/wiki/Reference:Service>`Continuum.Service`</a></td>
      <td>The service instance attached to the domain</td>
      <td>False</td>
    </tr>
