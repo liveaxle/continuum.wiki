@@ -106,6 +106,8 @@ Users.outbound = function(data) {
   // perform custom, synchronous transforms
   return data;
 };
+
+export default Users;
 ```
 
 ```
