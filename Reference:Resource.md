@@ -240,24 +240,15 @@ A Resource is a way to set up HTTP communication with a data provider. The idea 
 ### Examples
 ***
 
+While you can work with Resource instances directly, it is advised you do so within the control-flow of a Domain.
+
 ```
-// /app/domains/users/users.service.js
+// /app/domains/users/users.resource.js
 
-import {Service} from '@continuum/continuum';
+import {Resource} from '@continuum/continuum';
 
-const Users = new Service();
+export default new Resource('users', {});
 
-Users.inbound = function(data) {
-  // perform custom, synchronous transforms
-  return data;
-};
-
-Users.outbound = function(data) {
-  // perform custom, synchronous transforms
-  return data;
-};
-
-export default Users;
 ```
 
 ```
@@ -265,6 +256,6 @@ export default Users;
 import {Users} from '/app/domains';
 
 function Controller() {
- Users.get(); // inbound transforms will be called in this flow
+ Users.get(); // The Domain will call Resource.get in its control-flow.
 }
 ```
