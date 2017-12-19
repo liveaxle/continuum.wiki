@@ -4,6 +4,8 @@ Domains are a way to represent a "real world" thing. They are usually considered
 
 ### Members
 
+***
+
 <table>
   <thead>
    <tr>
@@ -55,6 +57,8 @@ Domains are a way to represent a "real world" thing. They are usually considered
 
 ### Methods
 
+***
+
 <table>
   <thead>
    <tr>
@@ -68,14 +72,22 @@ Domains are a way to represent a "real world" thing. They are usually considered
    <tr>
      <td>get</td>
      <td>
-<table>
-<tr>
-  <th>Name</th>
-  <th>Arguments</th>
-  <th>Returns</th>
-  <th>Description</th>
-</tr>
-</table>
+       <table>
+         <tr>
+           <th>Name</th>
+           <th>Type</th>
+           <th>Options</th>
+           <th>Description</th>
+         </tr>
+         <tr>
+           <td>config</td>
+           <td>Object</td>
+           <td>
+             {none required}
+           </td>
+           <td> This is the configuration object that the Domain will pass to each step/component of the Get flow.
+         </tr>
+       </table>
      </td>
      <td>Uses the Domain to get data from the Store and/or the Resource</td>
      <td>False</td>
