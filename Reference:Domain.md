@@ -90,7 +90,25 @@ Domains are a way to represent a "real world" thing. They are usually considered
        </table>
      </td>
      <td>Uses the Domain to get data from the Store and/or the Resource</td>
-     <td>False</td>
+     <td>Promise</td>
+   </tr>
+   <tr>
+     <td>subscribe</td>
+     <td>
+       <table>
+         <tr>
+           <th>Name</th>
+           <th>Type</th>
+           <th>Options</th>
+           <th>Description</th>
+         </tr>
+         <tr>
+       </table>
+     </td>
+     <td>Subscribes to changes</td>
+     <td>
+       Returns a function to later cancel the subscription.
+     </td>
    </tr>
   </tbody>
 </table>
