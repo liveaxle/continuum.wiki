@@ -219,3 +219,5 @@ function updateUserThings(data) {
 }
 
 ```
+
+Ultimately, this is just javascript, you can structure your Domain as creatively as you want. The only constraint here is that the Domain proxies the `subscribe` and `dispatch` methods of the store it is given at the time of instantiation.
