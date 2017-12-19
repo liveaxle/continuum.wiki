@@ -42,13 +42,13 @@ Domains are a way to represent a "real world" thing. They are usually considered
    </tr>
    <tr>
      <td>Components</td>
-     <td><a href="https://github.com/continuum-studios/continuum/wiki/Reference:Components">Object</a></td>
+     <td>Object</td>
      <td>Any UI components attached to the domain</td>
      <td>False</td>
    </tr>
    <tr>
      <td>Constants</td>
-     <td><a href="https://github.com/continuum-studios/continuum/wiki/Reference:Constants">Object</a></td>
+     <td>Object</td>
      <td>Any constants you wish to include in your domain.</td>
      <td>False</td>
    </tr>
