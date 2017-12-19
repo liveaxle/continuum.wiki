@@ -103,11 +103,39 @@ Domains are a way to represent a "real world" thing. They are usually considered
            <th>Description</th>
          </tr>
          <tr>
+           <td>callback</td>
+           <td>Function</td>
+           <td></td>
+           <td>This function will be called when a change to the store happens.</td>
+         </tr>
        </table>
      </td>
      <td>Subscribes to changes</td>
      <td>
        Returns a function to later cancel the subscription.
+     </td>
+   </tr>
+   <tr>
+     <td>dispatch</td>
+     <td>
+       <table>
+         <tr>
+           <th>Name</th>
+           <th>Type</th>
+           <th>Options</th>
+           <th>Description</th>
+         </tr>
+         <tr>
+          <td>data</td>
+          <td>mixed</td>
+          <td></td>
+          <td>Data you wish to send to all current store subscriptions.</td>
+         </tr>
+       </table>
+     </td>
+     <td>Forces subscribers to be notified of a store change,</td>
+     <td>
+       Data from the store
      </td>
    </tr>
   </tbody>
