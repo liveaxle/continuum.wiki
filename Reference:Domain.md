@@ -140,3 +140,29 @@ Domains are a way to represent a "real world" thing. They are usually considered
    </tr>
   </tbody>
 </table>
+
+### Examples
+***
+
+```
+// /app/domains/users/index.js
+
+import {Domain} from '@continuum/continuum';
+import Store from './users.store';
+import Service from './users.service';
+import Model from './users.model';
+import Resource from './users.resource';
+import Constants from './users.constants';
+import Components from './users.components';
+
+export default new Domain('users', {Store, Service, Model, Resource, Constants, Components});
+```
+
+```
+// /app/views/home.js
+import {Users} from '/app/domains';
+
+function Controller() {
+ Users.get();
+}
+```
