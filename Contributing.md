@@ -1,5 +1,3 @@
-# Contributing
-
 Help us make this software great!
 
 ### Procedure
