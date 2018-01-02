@@ -18,25 +18,25 @@ Domains are a way to represent a "real world" thing. They are usually considered
   <tbody>
    <tr>
      <td>Service</td>
-     <td><a href="https://github.com/continuum-studios/continuum/wiki/Reference:Service">Continuum.Service</a></td>
+     <td><a href="https://github.com/liveaxle/continuum/wiki/Reference:Service">Continuum.Service</a></td>
      <td>The service instance attached to the domain</td>
      <td>False</td>
    </tr>
    <tr>
      <td>Resource</td>
-     <td><a href="https://github.com/continuum-studios/continuum/wiki/Reference:Resource">Continuum.Resource</a></td>
+     <td><a href="https://github.com/liveaxle/continuum/wiki/Reference:Resource">Continuum.Resource</a></td>
      <td>The resource where the source data for this domain exists.</td>
      <td>False</td>
    </tr>
    <tr>
      <td>Store</td>
-     <td><a href="https://github.com/continuum-studios/continuum/wiki/Reference:Store">Continuum.Store</a></td>
+     <td><a href="https://github.com/liveaxle/continuum/wiki/Reference:Store">Continuum.Store</a></td>
      <td>The store instance where domain data is locally saved</td>
      <td>False</td>
    </tr>
    <tr>
      <td>Model</td>
-     <td><a href="https://github.com/continuum-studios/continuum/wiki/Reference:Model">Continuum.Model</a></td>
+     <td><a href="https://github.com/liveaxle/continuum/wiki/Reference:Model">Continuum.Model</a></td>
      <td>The the Joi models for the domain data.</td>
      <td>False</td>
    </tr>
