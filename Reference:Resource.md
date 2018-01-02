@@ -31,13 +31,30 @@ A Resource is a way to set up HTTP communication with a data provider. The idea 
            <th>name</th>
            <th>type</th>
            <th>description</th>
+           <th>defaults</th>
            <th>required</th>
          </tr>
          <tr>
-           <td>path</td>
+           <td>base</td>
            <td>string</td>
            <td>can be used as the Resource's base url path instead of `name`</td>
+           <td>''</td>
            <td>false unless `name` is not provided</td>
+         </tr>
+         <tr>
+           <td>methods</td>
+           <td>object</td>
+           <td>This is a place for you to map URL patterns to HTTP endpoints.</td>
+           <td>
+           <code>
+all: '',
+find: '/:id',
+update: '/:id',
+create: '',
+remove: '/:id'
+           </code>
+           </td>
+           <td>false</td>
          </tr>
        </table>
      </td>
