@@ -47,11 +47,10 @@ A Resource is a way to set up HTTP communication with a data provider. The idea 
            <td>This is a place for you to map URL patterns to HTTP endpoints.</td>
            <td>
            <code>
-all: '',
-find: '/:id',
-update: '/:id',
-create: '',
-remove: '/:id'
+get: '',
+put: '/:id',
+post: '',
+delete: '/:id'
            </code>
            </td>
            <td>false</td>
