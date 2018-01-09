@@ -228,10 +228,32 @@ export default new Domain('users', {Store, Service, Model, Resource, Constants, 
 ```
 
 ```
+// Chaining to the Domain Flow
 // /app/views/home.js
 import {Users} from '/app/domains';
 
 function Controller() {
- Users.get();
+ Users.get().then(data => someStateFn(data));
 }
 ```
+
+```
+// Reacting to the Domain Flow
+// /app/views/home.js
+import {Users} from '/app/domains';
+
+function Controller() {
+ const subscriptions = {
+  users: Users.subscribe(someStateFn)
+ }
+
+ // Controller data init
+ Users.get()
+}
+
+function someStateFn(data) {
+  // set controller state
+}
+```
+
+For a React.js example of the above, see the demo app.
