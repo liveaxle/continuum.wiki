@@ -270,6 +270,22 @@ export default new Resource('users', {
 ```
 
 ```
+// /app/domains/users/users.resource.js
+// Resource with custom url needs.
+
+import {Resource} from '@liveaxle/continuum';
+
+export default new Resource('users', {
+  base: `<base url of resource, ie: process.env.API_URL>`,
+  methods: {
+    post: '/create' // this will build a url when posting as: `${base}/users/create`,
+    put: '/:id/update // this will first look to see if you provided a 'segments' object with {id: <value>} OR it will look at your data to see if theres a key of 'id'. If so, it will build a url as: `${base}/users/<user id>/update
+  }
+});
+```
+***
+
+```
 // /app/views/home.js
 import {Users} from '/app/domains';
 
