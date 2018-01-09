@@ -52,7 +52,7 @@ The store *can* be used outside of the domain flow. If you deem it necessary to 
            <th>Description</th>
          </tr>
          <tr>
-           <td>N/A</td>
+           <td colspan="4">N/A</td>
          </tr>
        </table>
      </td>
@@ -79,7 +79,7 @@ The store *can* be used outside of the domain flow. If you deem it necessary to 
          </tr>
        </table>
      </td>
-     <td><Store></td>
+     <td>The instance of the Store.</td>
      <td>Saves data to the store.</td>
    </tr>
    <tr>
