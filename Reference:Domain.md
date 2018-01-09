@@ -210,6 +210,33 @@ Domains are a way to represent a "real world" thing. They are usually considered
   </tbody>
 </table>
 
+### Configuration
+These are the options you can pass to a domain method.
+
+<table>
+ <thead>
+   <tr>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Default</th>
+   </tr>
+ </thead>
+ <tbody>
+  <tr>
+    <td>cache</td>
+    <td>Determines if data from the domain gets saved to the store.</td>
+    <td>true</td>
+  </tr>
+  <tr>
+    <td>force</td>
+    <td>Will force the domain to ignore what's in the store and go straight to the resource. *This will overwrite what is currently in the store*</td>
+    <td>false</td>
+  </tr>
+ </tbody>
+</table>
+***
+
+
 ### Examples
 ***
 
