@@ -261,9 +261,11 @@ While you can work with Resource instances directly, it is advised you do so wit
 ```
 // /app/domains/users/users.resource.js
 
-import {Resource} from '@continuum/continuum';
+import {Resource} from '@liveaxle/continuum';
 
-export default new Resource('users', {});
+export default new Resource('users', {
+  base: `<base url of resource, ie: process.env.API_URL>`
+});
 
 ```
 
