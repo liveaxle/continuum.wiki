@@ -93,6 +93,75 @@ Domains are a way to represent a "real world" thing. They are usually considered
      <td>Promise</td>
    </tr>
    <tr>
+     <td>create</td>
+     <td>
+       <table>
+         <tr>
+           <th>Name</th>
+           <th>Type</th>
+           <th>Options</th>
+           <th>Description</th>
+         </tr>
+         <tr>
+           <td>config</td>
+           <td>Object</td>
+           <td>
+             {none required}
+           </td>
+           <td> This is the configuration object that the Domain will pass to each step/component of the Create flow.
+         </tr>
+       </table>
+     </td>
+     <td>Uses the Domain to POST data the Resource and then save to the Store</td>
+     <td>Promise</td>
+   </tr>
+   <tr>
+     <td>update</td>
+     <td>
+       <table>
+         <tr>
+           <th>Name</th>
+           <th>Type</th>
+           <th>Options</th>
+           <th>Description</th>
+         </tr>
+         <tr>
+           <td>config</td>
+           <td>Object</td>
+           <td>
+             {none required}
+           </td>
+           <td> This is the configuration object that the Domain will pass to each step/component of the Update flow.
+         </tr>
+       </table>
+     </td>
+     <td>Uses the Domain to PUT data the Resource and then update the Store</td>
+     <td>Promise</td>
+   </tr>
+   <tr>
+     <td>remove</td>
+     <td>
+       <table>
+         <tr>
+           <th>Name</th>
+           <th>Type</th>
+           <th>Options</th>
+           <th>Description</th>
+         </tr>
+         <tr>
+           <td>config</td>
+           <td>Object</td>
+           <td>
+             {none required}
+           </td>
+           <td> This is the configuration object that the Domain will pass to each step/component of the Remove flow.
+         </tr>
+       </table>
+     </td>
+     <td>Uses the Domain to DELETE data from the Resource and then update the Store</td>
+     <td>Promise</td>
+   </tr>
+   <tr>
      <td>subscribe</td>
      <td>
        <table>
