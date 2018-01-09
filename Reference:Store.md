@@ -52,17 +52,12 @@ The store *can* be used outside of the domain flow. If you deem it necessary to 
            <th>Description</th>
          </tr>
          <tr>
-           <td>key</td>
-           <td>String</td>
-           <td>
-             {none required}
-           </td>
-           <td> The Store's internal save-state is an Object. Meaning that you can have multiple keys to point to data you wish to save. Passing in a key will look for that data specifically. Omitting the key will return the default data for the store.</td>
+           <td>N/A</td>
          </tr>
        </table>
      </td>
-     <td>Promise</td>
-     <td>Get's data from the store</td>
+     <td>Data</td>
+     <td>Get's the store's contents</td>
    </tr>
    <tr>
      <td>set</td>
@@ -82,18 +77,10 @@ The store *can* be used outside of the domain flow. If you deem it necessary to 
            </td>
            <td>Data of any type you are trying to save to the store.</td>          
          </tr>
-         <tr>
-           <td>key</td>
-           <td>String</td>
-           <td>
-             {none required}
-           </td>
-           <td>If a key is provided the given data will be saved under that key as its accessor.</td>
-         </tr>
        </table>
      </td>
-     <td>Promise</td>
-     <td>Saves data to the store</td>
+     <td><Store></td>
+     <td>Saves data to the store.</td>
    </tr>
    <tr>
      <td>subscribe</td>
@@ -151,7 +138,7 @@ The store *can* be used outside of the domain flow. If you deem it necessary to 
 ```
 // /app/domains/users/users.store.js
 
-import {Store} from '@continuum/continuum';
+import {Store} from '@liveaxle/continuum';
 
 export default new Store({}); // initialize it with an empty object.
 ```
@@ -176,7 +163,7 @@ function updateUsers(data) {
 ```
 // /app/domains/users/users.store.js
 
-import {Store} from '@continuum/continuum';
+import {Store} from '@liveaxle/continuum';
 
 const Users = new Store([]);
 Users.stuff = new Store();
@@ -187,7 +174,7 @@ export default Users;
 
 ```
 // /app/domains/users/index.js
-import {Domain} from '@continuum/continuum'
+import {Domain} from '@liveaxle/continuum'
 import Store from './users.store';
 
 
