@@ -216,7 +216,7 @@ Domains are a way to represent a "real world" thing. They are usually considered
 ```
 // /app/domains/users/index.js
 
-import {Domain} from '@continuum/continuum';
+import {Domain} from '@liveaxle/continuum';
 import Store from './users.store';
 import Service from './users.service';
 import Model from './users.model';
