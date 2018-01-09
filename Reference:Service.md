@@ -30,61 +30,54 @@ As a best practice, functions attached to the Service should be *functionally pu
 
 ***
 
+The Service's OTS methods are _stubs_ grouped into two categories: `inbound` and `outbound`.
+
+##### Inbound
 <table>
-  <thead>
-   <tr>
-     <th>Name</th>
-     <th>Arguments</th>
-     <th>Returns</th>
-     <th>Description</th>
-   </tr>
-  </thead>
-  <tbody>
-   <tr>
-     <td>inbound</td>
-     <td>
-       <table>
-         <tr>
-           <th>Name</th>
-           <th>Type</th>
-           <th>Options</th>
-           <th>Description</th>
-         </tr>
-         <tr>
-           <td>data</td>
-           <td>Mixed</td>
-           <td>
-             {none required}
-           </td>
-           <td> Data provided from the Domain after retrieving it from Resource.
-         </tr>
-       </table>
-     </td>
-     <td>Data after any transforms.</td>
-     <td>Moment in time after data is fetched and before returned to the caller to perform any transforms.</td>
-   </tr>
-   <tr>
-     <td>outbound</td>
-     <td>
-       <table>
-         <tr>
-           <th>Name</th>
-           <th>Type</th>
-           <th>Options</th>
-           <th>Description</th>
-         </tr>
-         <tr>
-           <td>data</td>
-           <td>Mixed</td>
-           <td></td>
-           <td>Data from domain.</td>
-         </tr>
-       </table>
-     </td>
-     <td>Data after any transforms</td>
-     <td>Moment in time to transform data before it goes out to whatever is behind Resource.</td>
-   </tr>
-  </tbody>
+<thead>
+<tr>
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>get</td>
+<td>Called In the Domain `GET` flow _after_ Model validation.</td>
+</tr>
+<tr>
+<td>create</td>
+<td>Called In the Domain `POST` flow _after_ sending data to the Resource.</td>
+</tr>
+<tr>
+<td>update</td>
+<td>Called In the Domain `PUT` flow _after_ sending data to the Resource.</td>
+</tr>
+</tbody>
+</table>
+
+##### Outbound
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>create</td>
+<td>Called In the Domain `POST` flow _before_ sending data to the Resource.</td>
+</tr>
+<tr>
+<td>update</td>
+<td>Called In the Domain `PUT` flow _before_ sending data to the Resource.</td>
+</tr>
+<tr>
+<td>delete</td>
+<td>Called In the Domain `DELETE` flow _before_ sending data to the Resource.</td>
+</tr>
+</tbody>
 </table>
 
 ### Examples
@@ -97,13 +90,14 @@ import {Service} from '@continuum/continuum';
 
 const Users = new Service();
 
-Users.inbound = function(data) {
+Users.inbound.get = function(data) {
   // perform custom, synchronous transforms
-  return data;
+  return data.filter(Boolean);
 };
 
-Users.outbound = function(data) {
+Users.outbound.update = function(data) {
   // perform custom, synchronous transforms
+  delete data.propertyNotToBeSentToResource;
   return data;
 };
 
