@@ -19,6 +19,7 @@ Reference
 3. [Service](https://github.com/liveaxle/continuum/wiki/Reference:Service)
 4. [Resource](https://github.com/liveaxle/continuum/wiki/Reference:Resource)
     1. [Response](https://github.com/liveaxle/continuum/wiki/Reference:Resource:Response)
+    2. [Request](https://github.com/liveaxle/continuum/wiki/Reference:Resource:Request)
 5. [Model](https://github.com/liveaxle/continuum/wiki/Reference:Model)
 5. [Data](https://github.com/liveaxle/continuum/wiki/Reference:Data)
 6. [Router](https://github.com/liveaxle/continuum/wiki/Reference:Router)
