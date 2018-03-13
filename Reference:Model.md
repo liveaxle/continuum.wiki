@@ -94,12 +94,12 @@ While you can work with Resource instances directly, it is advised you do so wit
 import Joi from 'joi';
 import {Model} from '@continuum/continuum';
 
-export default new Model('users', {
+export default new Model('users', Joi.object({
   first_name: Joi.string().required().default(''),
   last_name: Joi.string().required().default(''),
   age: Joi.number().required().default(0),
   email: Joi.string().email().default('')
-}, {});
+}), {});
 
 ```
 
