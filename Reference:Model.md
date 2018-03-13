@@ -92,7 +92,7 @@ While you can work with Resource instances directly, it is advised you do so wit
 ```
 // /app/domains/users/users.model.js
 import Joi from 'joi';
-import {Model} from '@continuum/continuum';
+import {Model} from '@liveaxle/continuum';
 
 export default new Model('users', Joi.object({
   first_name: Joi.string().required().default(''),
