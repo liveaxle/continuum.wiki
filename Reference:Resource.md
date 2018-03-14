@@ -55,6 +55,11 @@ delete: '/:id'
            </td>
            <td>false</td>
          </tr>
+         <tr>
+          <td>http</td>
+          <td>Object</td>
+          <td>Axios configuration options that will be sent to the request</td>
+         </tr>
        </table>
      </td>
      <td>False</td>
